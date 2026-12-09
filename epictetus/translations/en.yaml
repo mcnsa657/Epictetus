@@ -1,0 +1,180 @@
+configuration:
+  detection_source:
+    name: How people are found
+    description: camera_box = your Reolink camera's own on-device person detection (the launch setup). frigate = a separate Frigate add-on.
+  camera_box_host:
+    name: Camera or recorder address
+    description: 'The address of your Reolink camera or recorder on your network, for example 192.168.1.20. A camera with no recorder: the camera''s own address, with the channel set to 0. Reserve the address in your router so it never changes. Used when "How people are found" is camera_box.'
+  camera_box_username:
+    name: Camera or recorder login name
+    description: Usually admin.
+  camera_box_password:
+    name: Camera or recorder password
+    description: Kept on this machine, in your Home Assistant add-on settings.
+  test_house_vehicle:
+    name: Car alarm live trial (one home only)
+    description: 'The driveway car alarm is always on. This adds the trial in one home: each alarm asks whether it was real, and after 4 false alarms, or 9 alarms, in a day it only records until midnight. Leave off anywhere else.'
+  c8_shadow:
+    name: Moving-car check, log only (testing)
+    description: For testing only. Leave off until Epictetus support says otherwise.
+  witness_verifier:
+    name: Use the camera's picture to confirm a doubted view
+    description: When Epictetus doubts its view because a parked car moved, a still picture from the camera confirms the camera itself did not move, so it trusts the view again sooner. Leave off until Epictetus support says otherwise.
+  local_event_record:
+    name: Keep a picture with each event
+    description: On unless you turn it off. Each event Epictetus records (an alert, a chime) keeps the camera picture and a short video of that moment, on this computer only. They are never put in a backup and are deleted after 7 days.
+  walk_result_line:
+    name: Say the walk's result
+    description: After the setup walk, show the walk's result.
+  phantom_background:
+    name: Check the empty picture in the background
+    description: Look for things the camera mistakes for a person without making you wait. You are asked for the empty-picture check only when one is found.
+  cant_walk:
+    name: Offer "I can't walk here"
+    description: On the walk, mark a place you cannot walk. A person standing there is treated as a possible child.
+  one_area:
+    name: One saved area per camera
+    description: Keep only the area in use for each camera. Earlier versions are not kept or restored.
+  walk_words:
+    name: Step-by-step walk instructions
+    description: Show the walk's step-by-step instructions.
+  child_line_m:
+    name: Child line
+    description: 'Who Epictetus treats as a child on the driveway: the Possible child alert and the loud car alarm. Leave empty for the standard setting.'
+  contain_foot_match:
+    name: A child standing at an adult's feet
+    description: A child standing right in front of an adult is treated as a separate person, not as part of the adult. A child who is held up is not.
+  far_anchor:
+    name: Mark an upright object at the far end
+    description: Driveway cameras only. After the setup walk, tap where something upright at the far end meets the ground and its top, and enter its size. It helps Epictetus where you could not walk.
+  square_correction:
+    name: Correct parts of the area from everyday visitors
+    description: 'With the everyday-visitor check on: a part of the area where many visitors read consistently off is corrected, by at most 10 percent, and shown on the home screen.'
+  shadow_audit:
+    name: Check against everyday visitors
+    description: For the first days, Epictetus compares each visitor far away with the same visitor nearby. A part that does not match is drawn red on the home screen. Alerts are unchanged.
+  walked_reach_px:
+    name: Reach beyond walked ground (px)
+    description: How far from walked ground a reading may be taken, from 20 to 150. Only with Show which parts are walked on. Leave empty for 150.
+  critical_sound:
+    name: Alarm sound on iPhones
+    description: 'The sound of a critical alarm on an iPhone: the Epictetus alarm, its rising version, or the phone''s own. Each iPhone imports the sound file once (see the documentation). Until then the iPhone plays its own alarm sound.'
+  near_field_620:
+    name: Wider band right under the driveway camera
+    description: Epictetus does not read people standing very close under the camera. This widens that band a little. Leave off until the near-camera test walk has been done.
+  camera_box_extra_channels:
+    name: Pool and gate cameras' recorder channels
+    description: Needed to set up a pool or gate camera on your recorder. Write pool= and gate= with each camera's channel, for example pool=1,gate=2, numbered like the driveway's channel. Only the cameras listed here, and the driveway, can be picked in setup. Leave it empty if you only set up a driveway.
+  camera_box_own_cameras:
+    name: Cameras with no recorder (testing)
+    description: 'Reads each camera listed below on its own, for cameras that are not connected to a recorder. Leave off: this is being tested.'
+  camera_box_cameras:
+    name: Pool and gate cameras with no recorder (testing)
+    description: Only used when the switch above is on. Write pool= and gate= with each camera's own address, for example pool=192.168.1.70,gate=192.168.1.71. Give each camera a fixed address in your router so it does not change. Each camera uses the driveway camera's login.
+  camera_box_channel:
+    name: Driveway camera's recorder channel
+    description: 'The channel of the camera that films your driveway: the Reolink app''s channel number minus one (CH1 is 0, CH4 is 3). A camera on its own, with no recorder, is 0. The default is 0. Only this camera can be set up as a driveway.'
+  camera_box_shadow:
+    name: Extra camera reader (testing)
+    description: For testing only. Leave it off.
+  mqtt_source:
+    name: Home Assistant status connection
+    description: auto = use the broker Home Assistant already uses (recommended). manual = type the broker below. off = no Epictetus status in Home Assistant, including the "Alive" check.
+  mqtt_host:
+    name: Broker address (manual only)
+    description: Only used when the status connection is set to manual.
+  mqtt_port:
+    name: Broker port (manual only)
+    description: Only used when the status connection is set to manual.
+  mqtt_user:
+    name: Broker login name (manual only)
+    description: Only used when the status connection is set to manual.
+  mqtt_password:
+    name: Broker password (manual only)
+    description: Only used when the status connection is set to manual.
+  timezone:
+    name: Time zone
+    description: Leave empty to use Home Assistant's own time zone.
+  lan_access:
+    name: Open from other devices on your network
+    description: Off = Epictetus opens only through Home Assistant (recommended). On = also reachable from your local network, always behind your Epictetus password.
+  trust_ingress_auth:
+    name: Skip the second password inside Home Assistant
+    description: Off = Epictetus asks for its own password (recommended). On = anyone who can open it inside Home Assistant can read it; every add-on you have installed is on that network, so turn it on knowingly.
+  diag_dev_endpoint:
+    name: Allow a local test server for the daily report (support only)
+    description: Off = the daily health report goes only to the Epictetus service over a secure connection (recommended). Turn on only when Epictetus support asks.
+  person_detail_logs:
+    name: Keep each person's details in the logs (for Epictetus support only)
+    description: Off = the box's logs never hold a person's position, score or size (recommended). Turn on only if Epictetus support asks you to.
+  ingress_peers:
+    name: Trusted Home Assistant addresses (advanced)
+    description: Advanced. Leave as it is.
+  log_level:
+    name: Log detail
+    description: info is normal. debug writes much more and is for support.
+  enter_frames:
+    name: Readings before an alert starts (advanced)
+    description: Advanced. Leave as it is (2).
+  exit_hold_s:
+    name: Seconds clear before an alert ends (advanced)
+    description: Advanced. Leave as it is (10).
+  blind_hold_s:
+    name: Seconds unable to see before "not monitoring" (advanced)
+    description: Advanced. Leave as it is (10).
+  refire_s:
+    name: Seconds between repeat alerts (advanced)
+    description: Advanced. Leave as it is (20).
+  persistence:
+    name: Latching alerts (advanced)
+    description: Advanced. Leave it off.
+  detector:
+    name: Detector version (advanced)
+    description: Advanced. Leave as it is.
+  site_id:
+    name: Site name (advanced)
+    description: Advanced. Leave empty unless your installer gave you one.
+  stature_calibrations:
+    name: Camera maps (installer)
+    description: Set by your installer. Leave as it is.
+  setup_walk_required:
+    name: Require the setup walk test (advanced)
+    description: Advanced. Leave as it is.
+  video_decode:
+    name: Video decoding (advanced)
+    description: Only used when people are found from video on this machine.
+  cascade_stream_url:
+    name: Video stream address (advanced)
+    description: Only used when people are found from video on this machine.
+  walk_selftest:
+    name: Walk self-test (testing)
+    description: For testing only. Leave it off.
+  test_faults:
+    name: Fault drills (testing)
+    description: For testing only. Leave it off.
+  lock_timing_log:
+    name: Timing log (testing)
+    description: For testing only. Leave it off.
+  frigate_url:
+    name: Frigate address
+    description: Only used when "How people are found" is frigate.
+  frigate_mqtt_host:
+    name: Frigate broker address
+    description: Only used when "How people are found" is frigate.
+  frigate_mqtt_port:
+    name: Frigate broker port
+    description: Only used when "How people are found" is frigate.
+  frigate_mqtt_user:
+    name: Frigate broker login name
+    description: Only used when "How people are found" is frigate.
+  frigate_mqtt_password:
+    name: Frigate broker password
+    description: Only used when "How people are found" is frigate.
+  frigate_topic_prefix:
+    name: Frigate topic prefix
+    description: Only used when "How people are found" is frigate. Usually frigate.
+  frigate_cameras:
+    name: Frigate cameras
+    description: Only used when "How people are found" is frigate.
+network:
+  8000/tcp: Not used. Access from your local network is set by "Open from other devices on your network" instead.

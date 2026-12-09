@@ -1,0 +1,147 @@
+# Epictetus app
+name: Epictetus
+version: 0.1.236
+image: ghcr.io/mcnsa657/epictetus-{arch}
+slug: epictetus
+description: Child alerts for the driveway and pool area, from the Reolink cameras you already own. Runs at home; daylight only.
+url: https://epictetus.co.nz
+homeassistant: 2026.10.2
+arch:
+- amd64
+ingress: true
+ingress_port: 8000
+panel_icon: mdi:shield-home
+panel_title: Epictetus
+init: false
+backup: hot
+backup_pre: sh /etc/epictetus/hot_backup.sh pre
+backup_post: sh /etc/epictetus/hot_backup.sh post
+backup_exclude:
+- '*.db'
+- '*.db-wal'
+- '*.db-shm'
+- '*.sqlite'
+- '*.sqlite-wal'
+- '*.sqlite-shm'
+- '*.sqlite3'
+- '*.sqlite3-wal'
+- '*.sqlite3-shm'
+- keystore/*
+- setup_code
+- auth_config.json
+- snapshots/*
+- evidence/*
+- intel/*
+- openvino_cache/*
+watchdog: http://[HOST]:[PORT:8000]/health
+ports:
+  8000/tcp: null
+ports_description:
+  8000/tcp: Not used. Browser access from the local network is controlled by the "lan_access" option instead (off by default); the UI is reachable through Home Assistant either way.
+map:
+- media:rw
+- share:ro
+video: true
+hassio_api: true
+homeassistant_api: true
+audio: true
+host_network: true
+services:
+- mqtt:want
+options:
+  log_level: info
+  detector: v1
+  trust_ingress_auth: false
+  lan_access: false
+  ingress_peers: 127.0.0.1,172.30.32.2
+  mqtt_source: auto
+  mqtt_host: ''
+  mqtt_port: 1883
+  mqtt_user: ''
+  mqtt_password: ''
+  site_id: ''
+  setup_walk_required: false
+  camera_box_host: ''
+  camera_box_username: admin
+  camera_box_password: ''
+  camera_box_channel: '0'
+  video_decode: auto
+  cascade_stream_url: ''
+  frigate_url: ''
+  frigate_mqtt_host: ''
+  frigate_mqtt_port: 1883
+  frigate_mqtt_user: ''
+  frigate_mqtt_password: ''
+  frigate_topic_prefix: frigate
+  frigate_cameras: []
+  stature_calibrations: []
+  enter_frames: 2
+  exit_hold_s: 10
+  blind_hold_s: 10
+  refire_s: 20
+  persistence: false
+schema:
+  log_level: list(debug|info|warning|error)
+  detector: list(v1|legacy)
+  mqtt_source: list(auto|manual|off)?
+  mqtt_host: str?
+  mqtt_port: port?
+  mqtt_user: str?
+  mqtt_password: password?
+  detection_source: list(frigate|camera_box)?
+  site_id: str?
+  cascade_stream_url: password?
+  video_decode: list(auto|cpu|vaapi)
+  setup_walk_required: bool?
+  walk_selftest: bool?
+  test_faults: bool?
+  lock_timing_log: bool?
+  camera_box_shadow: bool?
+  camera_box_host: str?
+  camera_box_username: str?
+  camera_box_password: password?
+  camera_box_channel: str?
+  camera_box_extra_channels: str?
+  camera_box_own_cameras: bool?
+  camera_box_cameras: str?
+  test_house_vehicle: bool?
+  witness_verifier: bool?
+  c8_shadow: bool?
+  near_field_620: bool?
+  local_event_record: bool?
+  walk_result_line: bool?
+  phantom_background: bool?
+  cant_walk: bool?
+  one_area: bool?
+  walk_words: bool?
+  shadow_audit: bool?
+  square_correction: bool?
+  far_anchor: bool?
+  contain_foot_match: bool?
+  child_line_m: list(1.20|1.30|1.40|1.50)?
+  walked_reach_px: int(20,150)?
+  critical_sound: list(epictetus|epictetus_rising|phone)?
+  frigate_url: str?
+  frigate_mqtt_host: str?
+  frigate_mqtt_port: port?
+  frigate_mqtt_user: str?
+  frigate_mqtt_password: password?
+  frigate_topic_prefix: str?
+  frigate_cameras:
+  - area: str
+    camera: str
+    zone_camera: str?
+  stature_calibrations:
+  - camera: str
+    calibrator: str
+  enter_frames: int(1,10)
+  exit_hold_s: float(1,300)
+  blind_hold_s: float(1,300)
+  refire_s: float(5,600)
+  persistence: bool
+  trust_ingress_auth: bool
+  diag_dev_endpoint: bool?
+  person_detail_logs: bool?
+  lan_access: bool?
+  ingress_peers: str?
+  timezone: str?
