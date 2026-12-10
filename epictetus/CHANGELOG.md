@@ -1,16 +1,14 @@
 # Changelog
 
-## 0.1.236
+## 0.1.237
 
-First public release.
-
-- Home is cleaner. "Warn me if Epictetus stops" and "Update overnight" are each asked once, in a pop-up the first time Home opens, then they live in Settings with a switch. If you choose Not now on the stop warning, one small line stays on Home until you turn it on or dismiss it.
-- A camera you never finished setting up no longer takes space on Home or sends you anything. One line under Settings says it is not set up, with a Set up button.
-- School-run times, for the school walk or the bus: Home says when one is on, and "Skip today" skips it for a day with no school. The words in Settings are plainer.
-- A temporary or other area you set up now sounds one chime for each visit, not one for every child who arrives.
-- Tapping the morning message now opens Epictetus.
-- Setup and Settings no longer show lines about weekly counts or licence checks. They are in the privacy policy.
-- One sentence now says what Epictetus is, everywhere: "Epictetus provides extra alerts to help you supervise children. Never rely on it in place of active adult supervision, fencing or other required barriers." The limits screen is titled "Know its limits".
-- The chime for a child going out during a school-run time has its own switch in Settings, on by default. With it off, a child going out during school-run times makes no chime and sends no alert. Outside those times the usual alerts apply.
-- If Epictetus can't start its detection on this computer, Home and your phones now say so, and tell you to enter the licence key again.
+- Any camera can be your driveway, your pool or another area, and a home can use just one of them. If the camera you pick for the driveway is not the one Epictetus reads first, Epictetus restarts for about a minute to use it.
+- On the Events page, Right and Wrong are one tap on each alert. Your answer stays where it is, and the page no longer jumps to another day.
+- The pool: the second alert at 30 seconds goes out only if a child is still in the area, and a child must be seen for a moment before the first alert. A child seen only for a moment may be alerted a moment later.
+- "I'm supervising" now says what the tap does, in pool setup, on your first pool alert and in help: it silences the pool area for 2 hours, or until the area has been empty for 2 minutes, whichever is sooner.
+- If your licence moved to another box, this box counts down with a message at 3 days and at 1 day. If you did not move it, write to Epictetus support and we will sort it out.
+- When the countdown ends, this box stops monitoring and clears its own activation.
+- Each chime now sends one message to your phone, not a second one after it. If a message fails to send it is tried again quietly.
+- If Epictetus cannot start its detection on this computer, Home and your phones now say so, and tell you to enter the licence key again.
 - If our licence server is down for a long time, a signed notice from us can keep your alerts running, and Home says so.
+- The weekly report and the add-on's Configuration tab use plainer words.
