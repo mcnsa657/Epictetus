@@ -1,6 +1,6 @@
 # Epictetus app
 name: Epictetus
-version: 0.1.237
+version: 0.1.238
 image: ghcr.io/mcnsa657/epictetus-{arch}
 slug: epictetus
 description: Child alerts for the driveway and pool area, from the Reolink cameras you already own. Runs at home; daylight only.
@@ -49,40 +49,15 @@ host_network: true
 services:
 - mqtt:want
 options:
-  log_level: info
-  detector: v1
-  trust_ingress_auth: false
-  lan_access: false
-  ingress_peers: 127.0.0.1,172.30.32.2
-  mqtt_source: auto
-  mqtt_host: ''
-  mqtt_port: 1883
-  mqtt_user: ''
-  mqtt_password: ''
-  site_id: ''
-  setup_walk_required: false
   camera_box_host: ''
   camera_box_username: admin
   camera_box_password: ''
   camera_box_channel: '0'
-  video_decode: auto
-  cascade_stream_url: ''
-  frigate_url: ''
-  frigate_mqtt_host: ''
-  frigate_mqtt_port: 1883
-  frigate_mqtt_user: ''
-  frigate_mqtt_password: ''
-  frigate_topic_prefix: frigate
   frigate_cameras: []
   stature_calibrations: []
-  enter_frames: 2
-  exit_hold_s: 10
-  blind_hold_s: 10
-  refire_s: 20
-  persistence: false
 schema:
-  log_level: list(debug|info|warning|error)
-  detector: list(v1|legacy)
+  log_level: list(debug|info|warning|error)?
+  detector: list(v1|legacy)?
   mqtt_source: list(auto|manual|off)?
   mqtt_host: str?
   mqtt_port: port?
@@ -91,7 +66,7 @@ schema:
   detection_source: list(frigate|camera_box)?
   site_id: str?
   cascade_stream_url: password?
-  video_decode: list(auto|cpu|vaapi)
+  video_decode: list(auto|cpu|vaapi)?
   setup_walk_required: bool?
   walk_selftest: bool?
   test_faults: bool?
@@ -134,12 +109,12 @@ schema:
   stature_calibrations:
   - camera: str
     calibrator: str
-  enter_frames: int(1,10)
-  exit_hold_s: float(1,300)
-  blind_hold_s: float(1,300)
-  refire_s: float(5,600)
-  persistence: bool
-  trust_ingress_auth: bool
+  enter_frames: int(1,10)?
+  exit_hold_s: float(1,300)?
+  blind_hold_s: float(1,300)?
+  refire_s: float(5,600)?
+  persistence: bool?
+  trust_ingress_auth: bool?
   diag_dev_endpoint: bool?
   person_detail_logs: bool?
   lan_access: bool?
