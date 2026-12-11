@@ -163,6 +163,46 @@ pass it on, Epictetus shows "Alerts can't reach you" for that phone. See
 
 ---
 
+## What Epictetus checks before it monitors
+
+Epictetus would rather say it is not monitoring than carry on when it cannot trust what it sees. These are the checks it makes.
+
+**Setup does not finish until:**
+- a test alert has reached a phone and someone has confirmed it arrived;
+- someone has read and accepted "What Epictetus can and cannot do" on every camera;
+- you have chosen a password of ten characters or more.
+
+**A camera says NOT MONITORING until:**
+- its address, login name and password are filled in;
+- its channel is a number from 0 to 63;
+- its setup walk is done. A walk is not used if anyone else is in the area, or if the person walking is cut off or hidden. Walk again with nobody else in the area;
+- its picture is arriving and its own person detection is updating;
+- its picture has turned to colour in the morning;
+- every camera has a clear picture (in the morning, all cameras start together);
+- it has not moved. If it was knocked, put it back and use **Walk again**.
+
+**Times it does not monitor, on purpose:**
+- At night. It works in daylight only, and no alerts or chimes about children are sent at night.
+- When you switch an area off. No alerts fire for it, including emergencies.
+- When the licence has stopped, after seven days of notices. Home says NOT MONITORING and why.
+
+**Where it does not guess:**
+- Some people it cannot read clearly:
+  - someone outside the area you walked, or very close to the camera;
+  - someone behind a parked car;
+  - someone on something raised;
+  - someone sitting, lying down or bent over;
+  - someone who has just come into view.
+  On the driveway such a person gets no chime and no alert. At the pool area they get one quiet notice.
+- On the driveway, if it cannot tell whether a vehicle is moving, you get the chime only.
+
+**When it refuses, it tells you.**
+- The reason shows next to the camera.
+- If a camera has not been monitoring for two minutes in daylight, your phone is told once, with the reason.
+- If your power, network, camera or Home Assistant is off, Epictetus cannot tell you. "Warn me if Epictetus stops" on Home sets up a warning from Home Assistant itself.
+
+---
+
 ## When something is not right
 
 If Epictetus will not start at all, see **If Epictetus will not start**
