@@ -34,7 +34,7 @@ THIRD-PARTY SOFTWARE. Epictetus is built on open-source components, each
 under its own licence. Those licences grant you rights in those
 components that this licence does not limit, and nothing here restricts
 any right you have under them. The components and their licences are
-listed in THIRD_PARTY_NOTICES.txt, which ships inside the app.
+listed in THIRD_PARTY_NOTICES.txt, which ships alongside this file.
 
 Epictetus Ltd, New Zealand
 https://epictetus.co.nz

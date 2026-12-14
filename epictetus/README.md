@@ -6,16 +6,16 @@ alerts to your family's phones through the Home Assistant app.
 
 Epictetus provides extra alerts to help you supervise children. Never rely on it in place of active adult supervision, fencing or other required barriers. It is not a swim monitor and does not detect
 drowning. It is not a pool alarm and has not been tested to any standard.
-It can miss a child, and it can alert when nothing is wrong.
+It can miss a child or alert late, and it can alert when nothing is wrong.
 
 ## What it does
 
 - **Driveway.** A loud alert when a child is in the driveway area while a
-  vehicle the camera can see is moving. A normal-volume chime each time a
-  child enters the driveway area. If a speaker is plugged into the
+  vehicle the camera can see is moving. A normal-volume chime when a
+  child enters the driveway area (one per visit, so a second child soon after may not get one). If a speaker is plugged into the
   Epictetus computer, the loud alert also sounds an alarm tone there.
 - **Pool area.** A phone alert when a child is in the pool area, even with
-  an adult there, until someone taps "I'm supervising". A chime plays on a
+  an adult there. It repeats once if nobody taps "I'm supervising". A chime plays on a
   speaker plugged into the Epictetus computer. There is no alarm tone at
   the pool.
 - **Each evening** it tells you it has stopped for the night. You can also
@@ -23,7 +23,7 @@ It can miss a child, and it can alert when nothing is wrong.
 
 ## How it decides
 
-It tells a child from an adult. A person it cannot read clearly (hidden,
+It looks for young children. It can mistake a child for an adult, or an adult for a child. A person it cannot read clearly (hidden,
 far away, carried) does not set off the driveway alert; at the pool it
 sends one quiet notice.
 
@@ -32,7 +32,7 @@ light.
 
 ## Your video
 
-Your camera video stays in your home. Alerts send words to your phones
+Your camera video is kept on your Epictetus computer. Alerts send words to your phones
 through Home Assistant, and the phone fetches the alert picture from your
 own Epictetus computer (from outside your home only if you have set up
 Home Assistant remote access). A short video of each alert is kept on your

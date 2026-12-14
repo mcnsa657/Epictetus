@@ -12,8 +12,8 @@ configuration:
     name: Camera or recorder password
     description: Kept on this machine, in your Home Assistant add-on settings.
   test_house_vehicle:
-    name: Car alarm live trial (one home only)
-    description: 'The driveway car alarm is always on. This adds the trial in one home: each alarm asks whether it was real, and after 4 false alarms, or 9 alarms, in a day it only records until midnight. Leave off anywhere else.'
+    name: Car alarm live trial (test house only)
+    description: 'This doesn''t turn the driveway car alarm on or off. It adds the trial at the test house: each alarm asks whether it was real, and after 4 false alarms, or 9 alarms, in a day it only records until midnight. Leave off anywhere else.'
   c8_shadow:
     name: Moving-car check, log only (testing)
     description: For testing only. Leave off until Epictetus support says otherwise.
@@ -97,7 +97,7 @@ configuration:
     description: Leave empty to use Home Assistant's own time zone.
   lan_access:
     name: Open from other devices on your network
-    description: Off = Epictetus opens only through Home Assistant (recommended). On = also reachable from your local network, always behind your Epictetus password.
+    description: Off = Epictetus opens only through Home Assistant (recommended). On = also reachable from your local network, still behind your Epictetus password.
   trust_ingress_auth:
     name: Skip the second password inside Home Assistant
     description: Off = Epictetus asks for its own password (recommended). On = anyone who can open it inside Home Assistant can read it; every add-on you have installed is on that network, so turn it on knowingly.
@@ -105,8 +105,8 @@ configuration:
     name: Allow a local test server for the daily report (support only)
     description: Off = the daily health report goes only to the Epictetus service over a secure connection (recommended). Turn on only when Epictetus support asks.
   person_detail_logs:
-    name: Keep each person's details in the logs (for Epictetus support only)
-    description: Off = the box's logs never hold a person's position, score or size (recommended). Turn on only if Epictetus support asks you to.
+    name: Keep each person's details in the logs (test boxes only)
+    description: Off = the box's logs never hold a person's position, score or size (recommended). Turn on only on an Epictetus test box.
   ingress_peers:
     name: Trusted Home Assistant addresses (advanced)
     description: Advanced. Leave as it is.
@@ -129,7 +129,7 @@ configuration:
     name: Latching alerts (advanced)
     description: Advanced. Leave it off.
   detector:
-    name: Detector version (advanced)
+    name: People-finding version (advanced)
     description: Advanced. Leave as it is.
   site_id:
     name: Site name (advanced)
