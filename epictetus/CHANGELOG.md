@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.245
+
+- If a camera update changes how it reports people, that camera stops monitoring until you walk it again.
+- A Gate camera's chime now follows only its own Chime switch.
+- If your subscription lapses, alerts keep running for 14 days, then stop with a clear notice.
+- Once a day the box sends a short health check with camera model and firmware. No pictures, names or addresses.
+- Small fixes.
+
 ## 0.1.244
 
 - Fixed: a camera could show another camera's picture. Each camera now shows only its own picture, in setup and in alerts.

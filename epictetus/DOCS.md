@@ -200,7 +200,7 @@ Epictetus would rather say it is not monitoring than carry on when it cannot tru
 **Times it does not monitor, on purpose:**
 - At night. It works in daylight only, and no alerts or chimes about children are sent at night.
 - When you switch an area off. No alerts fire for it, including emergencies.
-- When the licence has stopped, after seven days of notices. Home says NOT MONITORING and why.
+- When the licence has stopped, after fourteen days of notices. Home says NOT MONITORING and why.
 
 **Where it does not guess:**
 - Some people it cannot read clearly:
