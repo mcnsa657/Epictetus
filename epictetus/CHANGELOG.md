@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.247
+
+- The setup picture now appears when you pick a new main camera before its area is drawn.
+- The walk screen now says when your first walk is saved, and that a short check walk comes next.
+- The check walk no longer fails when the camera labels you as a person and an animal at once.
+- The check walk no longer counts one person as several when the camera gives them a new number.
+- The check walk no longer fails because of a still object, or because of people outside the area you drew.
+- The check walk now reminds you to be the only person in view.
+- Deleting one camera no longer removes the setup of another camera with a similar name.
+
 ## 0.1.246
 
 - Setup walks now work. Before this, every setup walk stopped part way with an error.
