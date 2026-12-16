@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.246
+
+- Setup walks now work. Before this, every setup walk stopped part way with an error.
+- If a licence key is refused, the reason is now kept in the log for support.
+
 ## 0.1.245
 
 - If a camera update changes how it reports people, that camera stops monitoring until you walk it again.
