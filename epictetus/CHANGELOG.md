@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.248
+
+- A child going out the Gate now sets off the alarm.
+- At the Gate, if Epictetus can't tell if someone going out is a child, the main phone chimes.
+- If a Gate alarm is still waiting for your tap, a second child going out does not sound it again.
+- The alarm screen now shows the time and the picture saved with the alarm, not a black live view.
+- The child setting now starts higher, and you can change it in Settings. One choice covers every camera.
+- A setup walk now ends at its time limit, and cancelling near the end keeps the result.
+- Every camera is checked at the same speed.
+
 ## 0.1.247
 
 - The setup picture now appears when you pick a new main camera before its area is drawn.
