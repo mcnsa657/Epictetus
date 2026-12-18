@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.1.250
+
+- One slow camera check no longer stops the other areas being checked.
+- The driveway and the Gate now chime once per visit. If that chime said "Cannot tell yet", a child found later still gets one.
+- New Gate switch, on by default: a chime when a child a little older than your setting goes out alone.
+- The driveway alarm now ends when night starts, like the other alarms.
+- Settings can now test the alarm sound. The driveway uses the house speaker. The Gate and pool use the camera's own siren.
+- Home now says when pool or Gate alerts reach no phone. You cannot remove the last phone without a question.
+- If a camera's software changes and it stops sending people, Home now says so.
+- Settings now warns when the camera's smallest-person setting could miss a small child far away.
+- Home now warns when a camera sends too few pictures a second.
+- Alerts on Android phones now expire after 10 minutes instead of arriving late.
+- The school-run chime now shows the time it happened.
+- Each alert's record now shows how fast it was sent.
+- The open-source licence notices are now complete.
+
 ## 0.1.249
 
 - Alarms now show the time they happened. Tap one to open that moment.
