@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.249
+
+- Alarms now show the time they happened. Tap one to open that moment.
+- At the pool, a child is picked up again sooner when the camera gives them a new number.
+- If a camera's pictures fall behind, it now shows as not monitoring until it catches up.
+- Just after a restart, a camera says "Starting the camera" instead of showing a fault.
+- An offline phone or a planned restart no longer shows as a camera fault.
+
 ## 0.1.248
 
 - A child going out the Gate now sets off the alarm.
