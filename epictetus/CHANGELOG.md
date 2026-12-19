@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.1.251
+
+- The lowest child setting you can choose is now higher.
+- Each alert now sends one push. There are no repeat or reminder pushes.
+- Camera sirens that are working no longer show as not reachable.
+- A push that failed is sent again only within 10 minutes. A restart no longer repeats an open alarm.
+- The alarm page now shows the picture taken at the alarm moment.
+- Alerts now carry their picture in the first push.
+- Without a valid paid or trial licence, Epictetus sends no alerts. Home says so in red.
+- Each alert and each held chime now writes a short note in the add-on log saying why.
+- Tapping an alert's push now plays its video, for every camera.
+- Alert videos are no longer lost when the box is busy.
+- Alert videos are now kept 30 days. Pictures are still kept 7 days.
+- You can now share an alert's video from the Events page.
+- Menu > Alerts now holds every alert switch, including each camera's chime.
+- I'm supervising can now pause pool alerts for 15 minutes, 30 minutes or 1 hour.
+- While pool alerts are paused, the top of every page says until when.
+
 ## 0.1.250
 
 - One slow camera check no longer stops the other areas being checked.
