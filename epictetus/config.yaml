@@ -1,6 +1,6 @@
 # Epictetus app
 name: Epictetus
-version: 0.1.251
+version: 0.1.252
 image: ghcr.io/mcnsa657/epictetus-{arch}
 slug: epictetus
 description: Child alerts for the driveway and pool area, from the Reolink cameras you already own. Runs at home; daylight only.
@@ -31,6 +31,7 @@ backup_exclude:
 - auth_config.json
 - snapshots/*
 - evidence/*
+- c8_capture/*
 - intel/*
 - openvino_cache/*
 watchdog: http://[HOST]:[PORT:8000]/health

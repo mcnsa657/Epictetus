@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.252
+
+- Driveway pictures around each moving-car reading now stay on this box for 7 days. They help find false car alerts. They never go in a backup.
+
 ## 0.1.251
 
 - The lowest child setting you can choose is now higher.
