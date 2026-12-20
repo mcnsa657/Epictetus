@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.253
+
+- Driveway: faster alerts when a child is standing still as a vehicle starts moving.
+- Gate: fewer false exit alerts when the camera briefly loses track of a child.
+- Gate: better exit detection when two children are close together.
+- Driveway pictures now also keep a still of each parked car. They stay on this box for 7 days. They never go in a backup.
+
 ## 0.1.252
 
 - Driveway pictures around each moving-car reading now stay on this box for 7 days. They help find false car alerts. They never go in a backup.
