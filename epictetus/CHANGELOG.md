@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.1.254
+
+- Event page: the alert's video now starts with its picture. If the video will not play, the picture stays instead of a blank box.
+- Alerts page: the line about how fast your alerts were is gone.
+- Alerts page: the pool pause buttons now say 15 minutes, 30 minutes and 1 hour. They pause pool alerts and nothing else.
+- Driveway and Gate alerts stay on while pool is paused. Pool alerts come back on by themselves.
+- Home: camera coverage warnings moved from the front strip to each camera's own page. The coloured ground on the picture stays.
+- New Pause chimes: choose 15, 30 or 60 minutes to stop quiet child-in-area chimes and pushes on every camera.
+- Loud alerts stay on during Pause chimes: the driveway moving-car alert, the Gate alert and the pool alert.
+- Each camera shows when the pause ends, with a Resume button. It ends by itself within 60 minutes.
+- Alert details are simpler. They no longer show timing figures or a person's size.
+- Quiet pushes that cannot reach your phone within 60 seconds are now dropped, not delivered late. Loud alerts still retry for 10 minutes.
+- Gate: no false "Someone left the property." when a child steps behind an adult standing there.
+
 ## 0.1.253
 
 - Driveway: faster alerts when a child is standing still as a vehicle starts moving.
